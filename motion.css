@@ -1,0 +1,56 @@
+/* Motion enhances the original layout; all content is visible without JS. */
+.hero h1 .hero-line{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em;color:var(--ink)}
+.hero h1 .hero-line>span{display:block;color:var(--ink)}
+.hero h1 .hero-line-muted>span{color:#747d88}
+.availability{max-width:none;padding:.65rem .9rem;border:1px solid var(--line);border-radius:2rem;font-size:.875rem;line-height:1.45;color:#3b4d3d;transition:background .2s,border-color .2s}
+.availability::before{width:.5rem;height:.5rem;background:#209452;flex-shrink:0}
+.availability:hover{background:#edf5e7;border-color:#bed2b3}
+.contact-actions{display:flex;align-items:center;flex-wrap:wrap;gap:1.2rem 1.5rem;margin-top:1.8rem}
+.whatsapp-contact{background:var(--ink);color:#fff;border-color:var(--ink);gap:.65rem;white-space:normal}
+.whatsapp-contact:hover{background:#2c353e;color:white;transform:translateY(-2px)}
+.whatsapp-contact svg{flex-shrink:0}
+.contact-number{font-size:1rem;letter-spacing:.015em}
+.whatsapp-float{position:fixed;z-index:10;right:1.5rem;bottom:calc(1.25rem + env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:.65rem;max-width:calc(100vw - 2rem);min-height:3.25rem;padding:.85rem 1.1rem;border:1px solid #414a44;border-radius:2rem;background:#171b21;color:#fff;font-size:.875rem;line-height:1.2;box-shadow:0 5px 22px #161b2129;transition:transform .25s,background .25s,color .25s,box-shadow .25s}
+.whatsapp-float svg{color:#89edaa;flex-shrink:0}
+.whatsapp-float:hover{background:var(--accent);color:var(--ink);box-shadow:0 8px 28px #161b2133;transform:translateY(-3px)}
+.whatsapp-float:hover svg{color:#1c6939}
+.float-arrow{transition:transform .25s}
+.whatsapp-float:hover .float-arrow{transform:translate(2px,-2px)}
+.contact-section{padding-bottom:calc(6.2rem + env(safe-area-inset-bottom,0px))}
+.nav-contact,.button,.project-arrow{transition:transform .3s,background .3s,color .3s,border-color .3s}
+.nav-contact:hover{transform:translateY(-2px)}
+.project-link:hover .project-arrow,.project-link:focus-visible .project-arrow{transform:rotate(6deg)}
+.email-link>span{transition:transform .3s}
+.email-link:hover>span{transform:translate(5px,-5px)}
+@media(prefers-reduced-motion:no-preference){
+ .hero-top{animation:soft-arrive .7s cubic-bezier(.22,1,.36,1) both}
+ .hero h1 .hero-line>span{animation:line-arrive 1s cubic-bezier(.22,1,.36,1) .08s both}
+ .hero h1 .hero-line:nth-child(2)>span{animation-delay:.22s}
+ .hero-bottom{animation:soft-arrive .85s cubic-bezier(.22,1,.36,1) .3s both}
+ .case-header{animation:soft-arrive .8s cubic-bezier(.22,1,.36,1) both}
+ .availability::before{animation:availability-pulse 2.8s ease-out infinite}
+ .whatsapp-float{animation:contact-arrive .65s cubic-bezier(.22,1,.36,1) .65s backwards}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .project-image{transform:perspective(1000px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));transition:transform .5s cubic-bezier(.22,1,.36,1)}
+ .project-image.is-tracking{transition-duration:.16s}
+ .project-image img{transition:transform .7s cubic-bezier(.22,1,.36,1)}
+ .project-link:hover .project-image img{transform:scale(1.045)}
+}
+@keyframes line-arrive{from{opacity:0;transform:translateY(105%)}to{opacity:1;transform:translateY(0)}}
+@keyframes soft-arrive{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes contact-arrive{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes availability-pulse{0%{box-shadow:0 0 0 0 #20945255}65%,100%{box-shadow:0 0 0 8px #20945200}}
+@media(max-width:700px){
+ .availability{max-width:11rem;padding:.55rem .7rem;align-items:center;font-size:.875rem}
+ .contact-actions{align-items:flex-start;flex-direction:column;gap:.95rem;margin-top:1.5rem}
+ .contact-number{font-size:.9375rem}
+ .whatsapp-float{right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));padding:.8rem 1rem;min-height:3.1rem}
+ .contact-section{padding-bottom:calc(6rem + env(safe-area-inset-bottom,0px))}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .project-image,.hero-line>span{transform:none!important}
+}
+@media print{.whatsapp-float{display:none}.hero h1 .hero-line{overflow:visible}}
