@@ -1,0 +1,115 @@
+[
+  {
+    "id": "four",
+    "title": "FOUR",
+    "category": "Brand identity · Packaging",
+    "group": "brand",
+    "image": "four-cover.webp",
+    "summary": "Big personality, from the first look to the last bite.",
+    "tag": "Concept project",
+    "detail": "A self-initiated concept."
+  },
+  {
+    "id": "campaigns",
+    "title": "Campaigns & key visuals",
+    "category": "Campaigns · Art direction",
+    "group": "brand",
+    "image": "campaign-cover.webp",
+    "summary": "Distinct visual stories for technology, food and finance brands.",
+    "tag": "",
+    "detail": ""
+  },
+  {
+    "id": "feast",
+    "title": "Mr. Feast",
+    "category": "Brand identity · Packaging",
+    "group": "brand",
+    "image": "feast-cover.webp",
+    "summary": "A food-brand system with a confident green signature.",
+    "tag": "",
+    "detail": ""
+  },
+  {
+    "id": "packaging",
+    "title": "Packaging design",
+    "category": "Packaging · Product presentation",
+    "group": "brand",
+    "image": "packaging-cover.webp",
+    "summary": "Ten concepts, each with its own place on the shelf.",
+    "tag": "Concept series",
+    "detail": ""
+  },
+  {
+    "id": "fruit",
+    "title": "Fruit Ninja 2",
+    "category": "Campaign design · Game marketing",
+    "group": [
+      "brand",
+      "game"
+    ],
+    "image": "fruit-cover.webp",
+    "summary": "Turning gameplay energy into a visual invitation.",
+    "tag": "",
+    "detail": ""
+  },
+  {
+    "id": "farm",
+    "title": "My Perfect Farm",
+    "category": "Game UI/UX · 2D art",
+    "group": "game",
+    "image": "farm-cover.webp",
+    "summary": "A playful interface system for a growing farm: reward wheels, offers and gameplay screens.",
+    "tag": "",
+    "detail": ""
+  },
+  {
+    "id": "nitro",
+    "title": "Nitro League",
+    "category": "Game art · Visual systems",
+    "group": "game",
+    "image": "nitro-cover.webp",
+    "summary": "A connected visual language for a racing world: NFT land cards, icons and licence plates.",
+    "tag": "Big Immersive · 2023",
+    "detail": "Visual systems for Nitro League: NFT land cards, iconography, licence plates and 3D UI direction."
+  },
+  {
+    "id": "willie",
+    "title": "Willie's Runaway Adventure",
+    "category": "Game UI/UX · Visual development",
+    "group": "game",
+    "image": "willie-cover.webp",
+    "summary": "Vintage cartoon character. Modern mobile clarity.",
+    "tag": "",
+    "detail": ""
+  },
+  {
+    "id": "bully",
+    "title": "Bully Choices",
+    "category": "Game identity · Typography",
+    "group": "game",
+    "image": "bully-cover.webp",
+    "summary": "Finding the personality of a game through its title.",
+    "tag": "",
+    "detail": ""
+  },
+  {
+    "id": "art",
+    "title": "Visual development",
+    "category": "Concept art · Illustration · Storyboards",
+    "group": "game",
+    "image": "art-cover.webp",
+    "summary": "Exploring character, atmosphere and the story in a frame.",
+    "tag": "",
+    "detail": ""
+  },
+  {
+    "id": "motion",
+    "title": "Motion & interactive media",
+    "category": "Animation · Motion · Storytelling",
+    "group": "game",
+    "image": "motion-cover.webp",
+    "summary": "Character, movement and the story between frames.",
+    "tag": "",
+    "detail": ""
+  }
+]
